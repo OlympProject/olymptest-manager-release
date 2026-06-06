@@ -2,6 +2,14 @@
 
 **A desktop app for structured manual QA. Import TEST_SCENARIO.md suites, execute runs with clear status tracking, and export complete reports for handover.**
 
+[![Latest Release](https://img.shields.io/github/v/release/OlympProject/olymptest-manager-release?display_name=release&style=for-the-badge&logo=github)](https://github.com/OlympProject/olymptest-manager-release/releases/latest)
+[![Releases](https://img.shields.io/badge/Releases-All%20versions-1f6feb?style=for-the-badge&logo=github)](https://github.com/OlympProject/olymptest-manager-release/releases)
+[![Download Latest](https://img.shields.io/badge/Download-Latest%20Release-2ea043?style=for-the-badge&logo=github)](https://github.com/OlympProject/olymptest-manager-release/releases/latest)
+[![Website](https://img.shields.io/badge/Website-olympstack.com%2Folymptest-0a66c2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://olympstack.com/olymptest-manager)
+
+[![User Manual](https://img.shields.io/badge/User%20Manual-Read-cd7f32?style=for-the-badge&logo=readme&logoColor=white)](USERMANUAL.md)
+[![EULA](https://img.shields.io/badge/EULA-View-8250df?style=for-the-badge&logo=github)](EULA.md)
+
 OlympTestManager is a free desktop application for manual test execution. It is designed for QA engineers, developers, and release managers who need a clean workflow for importing markdown-based test suites, running checklists, documenting findings, and exporting readable reports.
 
 Website: https://olympstack.com  
